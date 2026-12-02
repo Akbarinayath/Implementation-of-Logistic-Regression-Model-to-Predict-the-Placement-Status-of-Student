@@ -18,8 +18,8 @@ To write a program to implement the the Logistic Regression Model to Predict the
 ```
 /*
 Program to implement the the Logistic Regression Model to Predict the Placement Status of Student.
-Developed by: Ranjith G
-RegisterNumber: 212224060209
+Developed by: Akbar I
+RegisterNumber: 212224230014
 */
 
 # Implementation of Logistic Regression Model
